@@ -67,3 +67,6 @@ desktop.ini
 
 # --- Other ---
 *.sqlite3
+
+# MediaPipe Tasks hand model (downloaded on first run)
+models/*.task
