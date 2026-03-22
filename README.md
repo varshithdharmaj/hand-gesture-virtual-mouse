@@ -61,9 +61,3 @@ python src/el_mouse_kontrol.py
 - More stable fingertip tracking
 - Improved click detection logic
 - Configuration GUI (sensitivity, camera selection)
-
-## 👤 Author
-
-**Hatice Sude Mutlu**  
-Computer Engineering Student  
-GitHub: https://github.com/HaticeSude
